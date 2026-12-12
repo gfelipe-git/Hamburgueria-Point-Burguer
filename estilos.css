@@ -452,6 +452,12 @@ a:hover{
     font-size: 14px;
 }
 
+#btn-cardapio,
+#btn-delivery,
+#btn-conheca{
+    color: #111315;
+}
+
 @media (max-width: 768px){
 
     header{
