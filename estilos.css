@@ -473,5 +473,87 @@ a:hover{
         gap: 20px;
     }
 
+        #inicio{
+        flex-direction: column;
+        padding: 40px 20px;
+        gap: 25px;
+    }
+
+    #apresentacao{
+        width: 100%;
+        text-align: center;
+    }
+
+    #apresentacao h2{
+        font-size: 32px;
+    }
+
+    #imagem-inicio{
+        width: 100%;
+    }
+
+    #imagem-inicio img{
+        height: 300px;
+    }
+
+        footer{
+        padding: 20px;
+    }
+
+    #informacoes-footer{
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .logomarca-pointburguer{
+        max-width: 100%;
+    }
+
+        #cardapio{
+        padding: 40px 15px;
+    }
+
+    #cardapio h1{
+        font-size: 32px;
+    }
+
+    #categorias-cardapio section{
+        padding: 15px;
+    }
+
+    .lista-produtos{
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .produto{
+        padding: 15px;
+    }
+
+        #fundo-carrinho{
+        padding: 10px;
+    }
+
+    #carrinho{
+        padding: 18px;
+        max-height: 90vh;
+    }
+
+    .item-pedido{
+        flex-wrap: wrap;
+    }
+
+    #btn-abrir-carrinho{
+        bottom: 15px;
+        right: 15px;
+        padding: 12px 18px;
+        font-size: 14px;
+    }
+
+    #notificacao{
+        left: 15px;
+        bottom: 15px;
+        width: calc(100% - 70px);
+    }
 }
 
