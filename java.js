@@ -126,6 +126,10 @@ botaoFinalizarPedido.addEventListener('click', () => {
     let linkWhatsapp = `https://wa.me/5531973131043?text=${encodeURIComponent(mensagem)}`;
 
     window.open(linkWhatsapp, '_blank');
+
+    pedido = [];
+    campoObservacoes.value = '';
+    atualizarCarrinho();
 });
 
 let botaoLimparPedido = document.querySelector('#btn-limpar-pedido');
