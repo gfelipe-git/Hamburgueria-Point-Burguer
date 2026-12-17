@@ -1,14 +1,9 @@
 
 let botaoCardapio = document.querySelector('#btn-cardapio');
-let botaoDelivery = document.querySelector('#btn-delivery');
 let botaoConheca = document.querySelector('#btn-conheca');
 
 botaoCardapio.addEventListener('click', () => {
     window.location.href = 'cardapio.html';
-});
-
-botaoDelivery.addEventListener('click', () => {
-    window.location.href = 'delivery.html';
 });
 
 let logomarcaPointBurguer = document.querySelector('.logomarca-pointburguer');
